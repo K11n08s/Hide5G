@@ -1,0 +1,9 @@
+Package: com.local.hide5g
+Name: Hide5G
+Version: 1.0.1
+Architecture: iphoneos-arm
+Description: Hides the 5G options in Settings for Turkish carriers, like before iOS 16.4.
+Maintainer: Hide5G
+Author: Hide5G
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0)
