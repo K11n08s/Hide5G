@@ -1,4 +1,5 @@
-// Hide5G - Hides the 5G options in Settings for Turkish carriers, like before iOS 16.4.
+// Hide5G - Hides the 5G options in Settings for all carriers.
+// With Turkish carriers, Settings looks like it did before iOS 16.4.
 // Runs only inside com.apple.Preferences. It does not touch CommCenter, carrier
 // bundles or any file, and it never writes a cellular setting.
 

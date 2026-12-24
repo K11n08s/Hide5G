@@ -1,8 +1,8 @@
 # Hide5G
 
-Hides the 5G options in Settings for Turkish carriers, like before iOS 16.4.
+Hides the 5G options in Settings for all carriers. With Turkish carriers, Settings looks like it did before iOS 16.4.
 
-iOS 16.4 enabled 5G support in Turkey and added 5G options to the cellular settings. Hide5G removes them from the interface.
+iOS 16.4 enabled 5G support in Turkey, which made the 5G options appear in the cellular settings there. Hide5G removes these options from the interface, whichever carrier you use.
 
 > **Hide5G does not turn 5G off.** It only hides the options. If your iPhone is in a 5G mode, Settings will show LTE, but the phone can still use 5G. To actually stop using 5G, select LTE in Voice & Data **before** installing.
 
@@ -18,7 +18,7 @@ iOS 16.4 enabled 5G support in Turkey and added 5G options to the cellular setti
 - Rootless jailbreaks only.
 - Made for iOS 16.4 and later. The hooks were written against iOS 16.0 and 17 headers.
 - If a class or method is missing on your iOS version, that hook is skipped and the option stays visible.
-- The hooks do not check the carrier, so the 5G options are hidden for any SIM.
+- Works with all carriers. The tweak does not check which SIM is installed.
 
 ## Installation
 
